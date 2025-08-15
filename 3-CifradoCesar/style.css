@@ -1,0 +1,119 @@
+/* Fondo morado y fuente moderna */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #6a1b9a;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    background-image: url('iconoDeMal.png');
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: 220px auto;
+    padding-top: 140px;
+}
+
+/* Asegura que el contenido esté por encima del fondo */
+body > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* Título Mal vibes */
+h1 {
+    color: #ffffff;
+    font-size: 2.2rem;
+    margin-bottom: 1.2rem;
+    letter-spacing: 2px;
+    text-align: center;
+    text-shadow:
+        0 0 6px #6a1b9a,
+        0 2px 8px #000,
+        1px 1px 0 #43ea7b;
+}
+
+/* Inputs y textarea */
+input, textarea {
+    width: 90vw;
+    max-width: 350px;
+    padding: 0.7em;
+    margin: 0.5em 0;
+    border-radius: 8px;
+    border: 2px solid #fff;
+    background: #7e3bb7;
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(106,27,154,0.07);
+    outline: none;
+    font-size: 16px; /* ✔️ tamaño ideal para móviles */
+}
+
+textarea {
+    resize: none;
+    min-height: 90px;
+    border: 2px solid #43ea7b;
+    font-size: 15px; /* 👍 un poco más pequeño para evitar scroll */
+}
+
+/* Botones Mal style */
+.botones {
+    display: flex;
+    gap: 0.5em;
+    justify-content: center;
+    width: 100%;
+}
+
+button {
+    background: #43ea7b;
+    color: #6a1b9a;
+    border: none;
+    border-radius: 8px;
+    padding: 0.7em 1.2em;
+    margin: 0.5em 0.3em;
+    font-size: 16px; /* ✅ mínimo recomendado */
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(67,234,123,0.09);
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #fff;
+    color: #6a1b9a;
+}
+
+/* Responsive para móvil */
+@media (max-width: 500px) {
+    body {
+        background-size: 140px auto;
+        padding-top: 80px;
+    }
+
+    h1 {
+        font-size: 2rem;
+        margin-top: 0.5em;
+    }
+
+    input {
+        font-size: 16px; /* seguir evitando zoom */
+        max-width: 98vw;
+    }
+
+    textarea {
+        font-size: 15px; /* se ve más cómodo y no hace scroll */
+        max-width: 98vw;
+    }
+
+    .botones button {
+        font-size: 16px;
+        padding: 0.7em 1.2em;
+    }
+}
+
+/* Placeholder color */
+input::placeholder,
+textarea::placeholder {
+    color: #e1cfff;
+    opacity: 1;
+}

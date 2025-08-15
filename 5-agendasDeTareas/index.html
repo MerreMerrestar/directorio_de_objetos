@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de tareas</title>
+    <style>
+#borrarbtn {
+  margin-top: 30px;      /* mantiene el margin-top */
+  margin-left: 5px;
+  border: 3px solid brown;
+  border-radius: 8px;
+  padding: 8px 12px;
+  background-color: #f5f5f5;
+  cursor: pointer;
+  font-size: 18px;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+#borrarbtn:hover {
+  background-color: #ffe6e6;
+  transform: scale(1.1);
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Agenda de Tareas</h1>
+        
+
+        <input type="text" id="agendador"> <button type="submit" style="margin-left: 5px" id="btn">agregar</button>
+
+        <h2>Tareas:</h2>
+    </header>
+
+    <main>
+        <div id="caja">
+            
+        </div>
+
+        <button id="borrarbtn">🗑️</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
